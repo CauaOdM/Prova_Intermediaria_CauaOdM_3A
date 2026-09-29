@@ -84,8 +84,8 @@ public class Data {
         int ano_inicio = 1970;
         int mes_inicio = 1;
 
-        while (ano_inicio <= ano) {
-            if (bissexto(ano)) {
+        while (ano_inicio <= ano-1) {
+            if (bissexto(ano_inicio)) {
                 delta += 366;
             } else {
                 delta += 365;
@@ -93,8 +93,8 @@ public class Data {
             ano_inicio ++;
         }
 
-        while (mes_inicio <= mes) {
-            delta+=maximoDias(mes, ano);
+        while (mes_inicio <= mes-1) {
+            delta+=maximoDias(mes_inicio, ano);
             mes_inicio ++;
         }
 

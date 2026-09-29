@@ -46,4 +46,28 @@ public class DataTest {
         d = new Data(2026, 12, 32);
         assertEquals(31, d.getDia());
     }
+
+    @Test
+    void tudoAbaixo() {
+        Data d = new Data(1969,0,0);
+        assertEquals(1,d.getDia());
+        assertEquals(1,d.getMes());
+        assertEquals(1970,d.getAno());
+        assertEquals(0, d.timestamp());
+    }
+
+    @Test
+    void mesAcima() {
+        Data d =new Data(2026, 13, 1);
+        assertEquals(12,d.getMes());
+    }
+
+    @Test
+    void hoje() {
+        Data d = new Data(2026, 9, 29);
+        assertEquals(29, d.getDia());
+        assertEquals(9, d.getMes());
+        assertEquals(2026, d.getAno());
+        assertEquals(20725,d.timestamp());
+    }
 }

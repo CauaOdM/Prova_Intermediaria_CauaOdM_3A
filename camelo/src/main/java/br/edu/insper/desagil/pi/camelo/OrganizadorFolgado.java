@@ -9,9 +9,9 @@ public class OrganizadorFolgado extends Organizador {
 
     @Override
     public boolean aceita(Tarefa tarefa) {
-        Data fim = tarefa.getFim();
+        Data inicio = tarefa.getInicio();
         Data ref = getReferencia();
-        if (fim != null && fim.timestamp() >= ref.timestamp()) {
+        if (inicio != null && inicio.timestamp() >= ref.timestamp()) {
             return true;
         } else {
             return false;
