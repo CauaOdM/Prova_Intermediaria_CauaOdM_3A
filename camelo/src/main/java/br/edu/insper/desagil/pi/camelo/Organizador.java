@@ -42,7 +42,7 @@ public abstract class Organizador {
         int fim = Integer.MAX_VALUE;
 
         for (Tarefa tarefa : validas) {
-            if (tarefa.getFim().timestamp() < fim) {
+            if (tarefa.getFim().timestamp() <= fim) {
                 fim = tarefa.getFim().timestamp();
                 proxima = tarefa;
             }

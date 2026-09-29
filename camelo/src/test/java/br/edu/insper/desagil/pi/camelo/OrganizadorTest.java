@@ -92,7 +92,7 @@ public class OrganizadorTest {
         when(t6.getFim().timestamp()).thenReturn(40);
         tarefas.add(t6);
 
-        OrganizadorFolgado empolgado = new OrganizadorFolgado(ref, tarefas);
+        OrganizadorEmpolgado empolgado = new OrganizadorEmpolgado(ref, tarefas);
         Tarefa proxima = empolgado.proximaTarefa();
         assertEquals(10, proxima.getFim().timestamp());
     }
