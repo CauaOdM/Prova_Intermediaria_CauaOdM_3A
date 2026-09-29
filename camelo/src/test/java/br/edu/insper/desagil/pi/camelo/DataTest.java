@@ -2,10 +2,12 @@ package br.edu.insper.desagil.pi.camelo;
 
 import org.junit.jupiter.api.Test;
 
+import static org.junit.jupiter.api.Assertions.assertEquals;
+
 public class DataTest {
     @Test
     void diaAcima() {
-        d = new Data(2026, 1, 32);
+        Data d = new Data(2026, 1, 32);
         assertEquals(31, d.getDia());
 
         d = new Data(2024, 2, 32); // bissexto
