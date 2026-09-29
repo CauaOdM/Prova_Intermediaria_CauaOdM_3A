@@ -38,7 +38,7 @@ public class Tarefa {
 
     public void agenda(Data inicio, Data fim) {
         if (inicio != null && fim != null) {
-            if (inicio.timestamp() == fim.timestamp()) {
+            if (inicio.timestamp() >= fim.timestamp()) {
                 throw new IllegalArgumentException("Problema no Agendamento!");
             }
         }
